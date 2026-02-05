@@ -37,9 +37,9 @@ def scrape_dlsite_ranking():
                 
                 # アフィリエイトID追加
                 if work_url and '?' not in work_url:
-                    work_url += '/?affiliate_id=realolchan'
+                    work_url += '/?affiliate_id=realolchan-01'
                 elif work_url and '?' in work_url:
-                    work_url += '&affiliate_id=realolchan'
+                    work_url += '&affiliate_id=realolchan-01'
                 
                 # 親要素から価格を取得
                 parent = work.find_parent('dl')
